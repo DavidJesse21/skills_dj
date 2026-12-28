@@ -164,7 +164,7 @@ dt[, seq_col := Map(`:`, b, a)]
 
 **Computing _on_ list columns**
 
-- `vapply()` most common approacg
+- `vapply()` most common approach
 
 ```r
 dt = data.table(
