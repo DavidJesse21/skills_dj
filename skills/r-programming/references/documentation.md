@@ -100,4 +100,4 @@ Only fetch a file if it matches the context:
 | --- | --- |
 | Documenting R6 classes | [rd-R6.Rmd](rd-R6.Rmd) |
 | Reuse or share documentation between multiple (related) R functions | [reuse.Rmd](reuse.Rmd) |
-| Raw Rd syntax needed | [writing_r_extensions.html](writing_r_extensions.html) |
+| Raw Rd syntax needed | [writing_r_extensions.html](writing-r-extensions.html) |

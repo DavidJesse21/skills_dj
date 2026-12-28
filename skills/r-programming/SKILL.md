@@ -94,4 +94,4 @@ The references do not necessarily contain comprehensive information about the to
 | --- | --- |
 | Documenting R code (functions etc.) | [documentation](./references/documentation.md) |
 | Visualization with `ggplot2` | [ggplot2](./references/ggplot2.md) |
-| Data wrangling and programming with `data.table` | [data.table](./references/r_data_table.md) |
+| Data wrangling and programming with `data.table` | [data.table](./references/r-data-table.md) |
