@@ -128,7 +128,7 @@ If one facet should be excluded, supply `NA` values:
   geom_hline(
     aes(yintercept = yintercept),
     data = data.table(
-      b_trt = c(0, 0, 3.5, NA_real_),
+      b_trt = c(0, 0, 3.5, 4.5),
       yintercept = c(0.018, 0.032, 0.4, NA_real_)
     ),
     linetype = "dashed",
@@ -143,7 +143,7 @@ Always customize axes (including titles) via `scale_x_` / `scale_y_` functions.
 Some common actions:
 
 - Set axis title via `name` argument
-- Explicitly set `breaks` arument
+- Explicitly set `breaks` argument
 - Customize `labels`; e.g., using `scales::label_percent(suffix = NULL)` for percentages
 - Set `expand` argument for controlling within-plot whitespace padding
   - E.g., `expand = c(0, 0)` removes any padding
