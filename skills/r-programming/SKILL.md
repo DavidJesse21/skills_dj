@@ -14,7 +14,6 @@ Personal conventions and best practices for programming in R.
 
 ## Project Management
 
-- Always use git for version control
 - R projects
   - Always use `renv` for R package management
   - Always use `box` for importing functions/packages and writing custom modules
